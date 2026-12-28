@@ -1,0 +1,390 @@
+[
+  {
+    "id": "0",
+    "nombre": "Lentejas estofadas con verduras",
+    "minutos": 45,
+    "tipo": "comida",
+    "taper": true,
+    "grupo": "Legumbre",
+    "ingredientes": [
+      "180 g lentejas",
+      "200 g patata",
+      "1 zanahoria",
+      "0.5 cebolla",
+      "0.5 pimiento",
+      "1 diente de ajo",
+      "700 ml caldo de verduras",
+      "2 cucharadas aceite",
+      "1 cucharadita pimentón",
+      "1 hoja laurel"
+    ],
+    "pasos": [
+      "Pica el ajo y las hortalizas. Corta la patata en dados y lava las lentejas.",
+      "Sofríe el ajo, la cebolla, el pimiento y la zanahoria 8 minutos. Añade el pimentón y remueve unos segundos.",
+      "Agrega la patata, las lentejas, el laurel y el caldo. Cocina 30-35 minutos hasta que estén tiernas. Añade agua si espesan demasiado."
+    ],
+    "adelanto": "Cocina las lentejas y reparte con su caldo. Añade un poco de agua al recalentar si espesan.",
+    "especial": false
+  },
+  {
+    "id": "1",
+    "nombre": "Dorada al horno con calabacín y patatas",
+    "minutos": 45,
+    "tipo": "cena",
+    "taper": false,
+    "grupo": "Pescado",
+    "ingredientes": [
+      "2 dorada de 400 g",
+      "400 g patata",
+      "1 calabacín",
+      "0.5 cebolla",
+      "1 limón",
+      "2 diente de ajo",
+      "2 cucharadas aceite",
+      "perejil"
+    ],
+    "pasos": [
+      "Calienta el horno a 200 °C. Corta la patata y la cebolla en rodajas finas.",
+      "Reparte ambas en una fuente con la mitad del aceite y hornea 20 minutos.",
+      "Añade el calabacín en rodajas y coloca encima las doradas. Aliña con ajo picado, limón, perejil y el resto del aceite. Hornea 18-22 minutos, hasta que la carne se separe de la espina."
+    ],
+    "adelanto": "",
+    "especial": false
+  },
+  {
+    "id": "2",
+    "nombre": "Arroz con pollo, pimiento y champiñones",
+    "minutos": 40,
+    "tipo": "comida",
+    "taper": true,
+    "grupo": "Pollo",
+    "ingredientes": [
+      "160 g arroz",
+      "350 g pechuga de pollo",
+      "1 pimiento",
+      "150 g champiñones",
+      "0.5 cebolla",
+      "1 diente de ajo",
+      "400 ml caldo de verduras",
+      "2 cucharadas aceite",
+      "0.5 cucharadita pimentón"
+    ],
+    "pasos": [
+      "Corta el pollo en dados, dóralo en el aceite y reserva.",
+      "Pica las verduras, lamina los champiñones y sofríe todo 8 minutos. Incorpora el pollo, el arroz y el pimentón. Remueve 1 minuto.",
+      "Vierte el caldo caliente y cuece unos 18 minutos, ajustando el líquido según el arroz. Comprueba que el pollo esté hecho y deja reposar 5 minutos."
+    ],
+    "adelanto": "Cocinad el arroz con pollo y verduras. Repartidlo en dos recipientes poco profundos y enfriadlo rápidamente y refrigeradlo en una hora. Por la mañana, llevadlo frío.",
+    "especial": false
+  },
+  {
+    "id": "3",
+    "nombre": "Tortilla de espinacas con tomate aliñado",
+    "minutos": 20,
+    "tipo": "cena",
+    "taper": false,
+    "grupo": "Huevo",
+    "ingredientes": [
+      "4 huevo",
+      "200 g espinacas",
+      "0.5 cebolla",
+      "2 tomate",
+      "1 diente de ajo",
+      "2 cucharadas aceite",
+      "orégano"
+    ],
+    "pasos": [
+      "Sofríe la cebolla y el ajo picados en una cucharada de aceite hasta que se ablanden.",
+      "Añade las espinacas y deja que se evapore el agua. Mézclalas con los huevos batidos y cuaja la tortilla por ambos lados.",
+      "Corta los tomates en rodajas y aliña con el aceite restante, sal y orégano."
+    ],
+    "adelanto": "",
+    "especial": false
+  },
+  {
+    "id": "4",
+    "nombre": "Macarrones integrales con boloñesa de pollo",
+    "minutos": 35,
+    "tipo": "comida",
+    "taper": true,
+    "grupo": "Pasta",
+    "ingredientes": [
+      "180 g macarrones integrales",
+      "300 g pollo picado",
+      "300 g tomate triturado",
+      "1 zanahoria",
+      "0.5 calabacín",
+      "0.5 cebolla",
+      "1 diente de ajo",
+      "2 cucharadas aceite",
+      "orégano"
+    ],
+    "pasos": [
+      "Pica el ajo y las verduras y sofríelos en el aceite durante 8 minutos.",
+      "Añade el pollo y desmenúzalo con una cuchara hasta que esté hecho. Incorpora el tomate y el orégano y cocina a fuego suave 15 minutos.",
+      "Mientras tanto, cuece la pasta al dente según el envase. Escurre y mezcla con la salsa. Si queda espesa, añade un poco de agua de cocción."
+    ],
+    "adelanto": "Preparad la boloñesa antes de cuajar la tortilla. Coced la pasta al dente, mezcladla con la salsa y repartidla en dos táperes. Al recalentar, añadid un chorrito de agua si hace falta.",
+    "especial": false
+  },
+  {
+    "id": "5",
+    "nombre": "Merluza al ajillo con brócoli y patata",
+    "minutos": 30,
+    "tipo": "cena",
+    "taper": false,
+    "grupo": "Pescado",
+    "ingredientes": [
+      "400 g merluza",
+      "350 g brócoli",
+      "300 g patata",
+      "3 diente de ajo",
+      "0.5 limón",
+      "2 cucharadas aceite",
+      "perejil"
+    ],
+    "pasos": [
+      "Cuece las patatas en dados unos 20 minutos. Separa el brócoli en ramilletes y cocínalo al vapor 7-9 minutos.",
+      "Dora los ajos laminados en el aceite y retíralos. Seca la merluza con papel de cocina.",
+      "Cocina el pescado en el mismo aceite 3-5 minutos por lado, según el grosor, hasta que esté hecho. Sirve con las verduras, el ajo, el limón y el perejil."
+    ],
+    "adelanto": "",
+    "especial": false
+  },
+  {
+    "id": "6",
+    "nombre": "Ensalada de garbanzos, atún y huevo",
+    "minutos": 15,
+    "tipo": "comida",
+    "taper": true,
+    "grupo": "Legumbre",
+    "ingredientes": [
+      "400 g garbanzos cocidos escurridos",
+      "2 lata atún",
+      "2 huevo",
+      "1 tomate",
+      "0.5 pepino",
+      "0.5 pimiento",
+      "0.25 cebolla",
+      "2 cucharadas aceite",
+      "1 cucharadas vinagre"
+    ],
+    "pasos": [
+      "Cuece los huevos 10 minutos en agua hirviendo. Enfría, pela y trocea.",
+      "Enjuaga y escurre los garbanzos. Pica las verduras y mézclalas con el atún escurrido y los garbanzos.",
+      "Añade los huevos. Lleva el aceite, el vinagre y la sal en un bote aparte y aliña al servir."
+    ],
+    "adelanto": "Coced los huevos. Mezclad los garbanzos, el atún y las verduras. Guardad el aliño aparte. Por la mañana, añadid el huevo y llevad el aliño.",
+    "especial": false
+  },
+  {
+    "id": "7",
+    "nombre": "Nochevieja · Entrantes y lomo al horno",
+    "minutos": 65,
+    "tipo": "cena",
+    "taper": false,
+    "grupo": "Carne",
+    "ingredientes": [
+      "100 g jamón serrano",
+      "150 g queso curado",
+      "400 g langostinos cocidos",
+      "100 g pan",
+      "0.5 limón",
+      "24 uva",
+      "500 g lomo de cerdo",
+      "400 g patata",
+      "1 cebolla",
+      "2 diente de ajo",
+      "100 ml agua",
+      "2 cucharadas aceite",
+      "romero"
+    ],
+    "pasos": [
+      "Hornea las patatas y la cebolla en rodajas con el agua y la mitad del aceite 15 minutos a 190 °C.",
+      "Frota el lomo con ajo, romero, sal y pimienta. Dóralo con el resto del aceite. Ásalo sobre las patatas 30-40 minutos. Comprueba la cocción y deja reposar 5 minutos antes de cortar.",
+      "Sirve primero el jamón y el queso con pan y los langostinos con limón. Reserva 12 uvas por persona para las campanadas."
+    ],
+    "adelanto": "",
+    "especial": true
+  },
+  {
+    "id": "8",
+    "nombre": "Arroz meloso con gambas y verduras",
+    "minutos": 40,
+    "tipo": "comida",
+    "taper": true,
+    "grupo": "Arroz",
+    "ingredientes": [
+      "160 g arroz",
+      "250 g gambas peladas",
+      "700 ml caldo de pescado",
+      "0.5 pimiento",
+      "0.5 calabacín",
+      "0.5 cebolla",
+      "100 g tomate triturado",
+      "1 diente de ajo",
+      "2 cucharadas aceite",
+      "0.5 cucharadita pimentón"
+    ],
+    "pasos": [
+      "Saltea las gambas en el aceite y retíralas. Sofríe el ajo y las verduras picadas 8 minutos.",
+      "Incorpora el tomate y cocina 5 minutos. Agrega el arroz y el pimentón y remueve.",
+      "Añade poco a poco el caldo caliente y cuece unos 18 minutos. Devuelve las gambas a la cazuela los últimos 3 minutos y comprueba que estén hechas. Reserva algo de caldo para recalentar."
+    ],
+    "adelanto": "Preparad el sofrito con el tomate y refrigeradlo. Dejad el arroz pesado en seco. Mañana, calentad el sofrito y terminad el arroz con el caldo y las gambas.",
+    "especial": false
+  },
+  {
+    "id": "9",
+    "nombre": "Crema de calabacín y tostadas de queso",
+    "minutos": 30,
+    "tipo": "cena",
+    "taper": false,
+    "grupo": "Verdura",
+    "ingredientes": [
+      "2 calabacín",
+      "1 puerro",
+      "150 g patata",
+      "400 ml caldo de verduras",
+      "200 g queso fresco",
+      "4 rebanada pan integral",
+      "2 cucharadas aceite"
+    ],
+    "pasos": [
+      "Lava y corta el puerro. Sofríelo 5 minutos con una cucharada de aceite.",
+      "Añade el calabacín y la patata en dados. Vierte el caldo, cuece 20 minutos y tritura hasta obtener una crema fina.",
+      "Tuesta el pan y reparte el queso fresco por encima. Termina con el aceite restante y sirve con la crema."
+    ],
+    "adelanto": "",
+    "especial": false
+  },
+  {
+    "id": "10",
+    "nombre": "Pollo asado con patatas y verduras",
+    "minutos": 65,
+    "tipo": "comida",
+    "taper": true,
+    "grupo": "Pollo",
+    "ingredientes": [
+      "2 cuarto trasero de pollo",
+      "500 g patata",
+      "2 zanahoria",
+      "1 cebolla",
+      "2 diente de ajo",
+      "0.5 limón",
+      "100 ml agua",
+      "2 cucharadas aceite",
+      "romero",
+      "tomillo"
+    ],
+    "pasos": [
+      "Precalienta el horno a 200 °C. Corta las patatas y zanahorias en rodajas y la cebolla en gajos. Distribuye en una fuente.",
+      "Coloca el pollo encima con la piel hacia arriba. Añade ajo picado, aceite, limón y hierbas. Vierte el agua en el fondo.",
+      "Hornea 50-60 minutos, regando con los jugos de la bandeja. Comprueba que el pollo esté completamente hecho en la parte más gruesa."
+    ],
+    "adelanto": "Meted el pollo y las verduras al horno con tiempo. Una vez asado, deshuesad el pollo y repartidlo con la guarnición y sus jugos. Mañana solo tendréis que recalentar.",
+    "especial": false
+  },
+  {
+    "id": "11",
+    "nombre": "Pizza de mozzarella, champiñones y jamón",
+    "minutos": 25,
+    "tipo": "cena",
+    "taper": false,
+    "grupo": "Pizza",
+    "ingredientes": [
+      "1 masa de pizza de 300 g",
+      "100 g tomate triturado",
+      "150 g mozzarella",
+      "150 g champiñones",
+      "100 g jamón cocido",
+      "1 cucharadita aceite",
+      "orégano"
+    ],
+    "pasos": [
+      "Precalienta el horno a 220 °C. Lamina los champiñones y saltéalos en el aceite para evaporar el exceso de agua.",
+      "Extiende la masa sobre papel de horno. Cubre con tomate y distribuye la mozzarella escurrida, el jamón troceado y los champiñones.",
+      "Espolvorea orégano y hornea 12-15 minutos o según indique el envase, hasta que la base esté dorada."
+    ],
+    "adelanto": "",
+    "especial": false
+  },
+  {
+    "id": "12",
+    "nombre": "Alubias blancas guisadas con verduras",
+    "minutos": 35,
+    "tipo": "comida",
+    "taper": true,
+    "grupo": "Legumbre",
+    "ingredientes": [
+      "400 g alubias cocidas escurridas",
+      "1 zanahoria",
+      "1 puerro",
+      "0.5 pimiento",
+      "0.5 cebolla",
+      "100 g espinacas",
+      "100 g tomate triturado",
+      "1 diente de ajo",
+      "300 ml caldo de verduras",
+      "2 cucharadas aceite",
+      "0.5 cucharadita pimentón",
+      "1 hoja laurel"
+    ],
+    "pasos": [
+      "Pica el ajo, la zanahoria, el puerro, el pimiento y la cebolla. Sofríe en el aceite 10 minutos.",
+      "Agrega el tomate y el pimentón y cocina 5 minutos. Incorpora las alubias escurridas, el caldo y el laurel.",
+      "Cuece a fuego suave 10 minutos. Añade las espinacas, cocina 3 minutos más y retira el laurel."
+    ],
+    "adelanto": "Prepara el guiso completo. Retira el laurel y reparte las alubias con su caldo. Añade agua al recalentar si han espesado.",
+    "especial": false
+  },
+  {
+    "id": "13",
+    "nombre": "Tortilla de patatas con ensalada mixta",
+    "minutos": 40,
+    "tipo": "cena",
+    "taper": false,
+    "grupo": "Huevo",
+    "ingredientes": [
+      "6 huevo",
+      "450 g patata",
+      "0.5 cebolla",
+      "150 ml aceite",
+      "100 g lechuga",
+      "1 tomate",
+      "0.5 pepino",
+      "1 cucharadas aceite",
+      "1 cucharadas vinagre"
+    ],
+    "pasos": [
+      "Pela y corta las patatas en láminas finas y la cebolla en tiras. Pocha en el aceite a fuego medio-bajo 20-25 minutos.",
+      "Escurre bien y mezcla con los huevos batidos y sal. Cuaja la tortilla en la sartén por ambos lados, con ayuda de un plato para darle la vuelta.",
+      "Lava y trocea la lechuga, el tomate y el pepino. Aliña con aceite, vinagre y sal justo antes de servir."
+    ],
+    "adelanto": "",
+    "especial": false
+  },
+  {
+    "id": "14",
+    "nombre": "Hamburguesas de ternera con ensalada",
+    "minutos": 25,
+    "tipo": "cena",
+    "taper": false,
+    "grupo": "Carne",
+    "ingredientes": [
+      "300 g ternera picada",
+      "2 pan de hamburguesa",
+      "1 tomate",
+      "100 g lechuga",
+      "0.25 cebolla",
+      "1 cucharadas aceite",
+      "1 cucharadas vinagre"
+    ],
+    "pasos": [
+      "Mezcla la carne con sal y pimienta. Forma una hamburguesa por persona.",
+      "Calienta la sartén con la mitad del aceite. Dora por ambas caras a fuego medio hasta que estén completamente cocinadas en el centro.",
+      "Tuesta el pan y monta las hamburguesas. Acompaña con la lechuga, la cebolla y el tomate aliñados con el resto del aceite y el vinagre."
+    ],
+    "adelanto": ""
+  }
+]
