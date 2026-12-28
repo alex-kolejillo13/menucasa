@@ -1,4 +1,4 @@
-<!doctype html><html lang=es><head><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XQV2guGoP18Q9i/kKZF/RDX1XE0YctbI16e4hmnFnRE='; style-src 'sha256-qdOYDSSguj+oW9PVvvbvMJB9hTiCBTe/VnjznLTREcI='; worker-src 'self'; manifest-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; script-src-attr 'none'; style-src-attr 'none'"><meta name="referrer" content="no-referrer"><meta name=viewport content="width=device-width, initial-scale=1"><title>MenúCasa</title><link rel=manifest href="./manifest.webmanifest"><link rel=apple-touch-icon href="192.png">
+<!doctype html><html lang=es><head><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-A6uCyYW8h9U7NCpGw9d2skm30UXHjILyC3PMVXnDLGY='; style-src 'sha256-ifz/NfXPrOmp+00uiGdzX8wxzza570BweI9axHccYVE='; worker-src 'self'; manifest-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; script-src-attr 'none'; style-src-attr 'none'"><meta name="referrer" content="no-referrer"><meta name=viewport content="width=device-width, initial-scale=1"><title>MenúCasa</title><link rel=manifest href="./manifest.webmanifest"><link rel=apple-touch-icon href="192.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f8f7f1;color:#203e34;font:15px/1.5 system-ui}header{background:#fffefa;border-bottom:1px solid #dedfd6}header>div,main{max-width:1120px;margin:auto;padding:17px 24px}header>div,.row,nav,.cell,.tools{display:flex;align-items:center;gap:10px}.row,header>div{justify-content:space-between;flex-wrap:wrap}strong,h1,h2,.day{font: bold 30px Georgia;letter-spacing:-1px}strong{display:flex;align-items:center;gap:8px}strong:before{content:'';background:#ff8259;border-radius:48%;width:30px;height:29px;box-shadow:inset -5px -4px #ed6841}button,input,textarea,select{font:inherit;color:inherit;padding:10px 14px;border:1px solid #dcded4;background:white;border-radius:12px}button{cursor:pointer;font-size:14px;font-weight:600}button:hover{background:#e8eddb}.on,.primary{background:#194e3d;color:white;border-color:transparent}.on:hover,.primary:hover{background:#306554}nav button,.bare{background:transparent;border-color:transparent}h1{font-size:44px;margin:6px 0 15px}h2{font-size:24px}small,.tag{font-size:12px;font-weight:600;color:#68776c}.tag{color:#a44925;text-transform:uppercase;letter-spacing:1.6px}.hero{margin:20px 0}.tools{flex-wrap:wrap}.week{display:grid;grid-template-columns:125px 1fr 1fr;gap:9px;align-items:stretch}.day{align-self:center;font-size:21px}.cell,article{background:#fff;border:1px solid #e3e3da;border-radius:17px;padding:12px}.cell{min-width:0}.cell svg{width:68px;flex-shrink:0}.name{padding:0;text-align:left;flex:1;font-size:15px;border:none;background:none;line-height:1.3;overflow-wrap:anywhere}.name small{display:block;margin-top:6px;font-weight:400}.actions button{padding:4px 7px;font-size:17px;display:block}.locked{background:#f0f5df;border-color:#c5d69c}.head{padding:9px 16px;font-weight:650;background:#ffe8cd;border-radius:12px}.night{background:#e3e7f7}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));gap:13px;margin:20px 0}article{padding:20px;break-inside:avoid}article h2{margin:0 0 10px}label{display:block;margin:10px 0}input[type=checkbox]{accent-color:#194e3d;width:18px;height:18px;vertical-align:middle}label:has(:checked).buy{text-decoration:line-through;opacity:.5}textarea,input:not([type=checkbox]),select{display:block;width:100%}dialog{border:none;border-radius:24px;width:min(560px,96%);color:inherit;padding:25px}dialog::backdrop{background:#102e2977}li{margin:8px 0}#print{display:none}.note{background:#eef1df;padding:14px;border-radius:12px}.mobile{display:none}footer{margin:25px 0;color:#586959}#toast{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#193f33;color:white;padding:13px;border-radius:12px;z-index:5}#toast:empty{display:none}
 @media(max-width:850px){header>div{justify-content:center}nav{overflow:auto;max-width:100%;gap:0}nav button{padding:9px}main,header>div{padding:12px}.week{grid-template-columns:1fr;gap:6px}.head,.sp{display:none}.mobile{display:inline}.day{margin:13px 0 4px}h1{font-size:35px}.hero{margin:12px 0}.tools{gap:5px}.tools button{padding:9px}.cell svg{width:55px}.actions{display:flex}.cell{padding:9px}.name{font-size:14px}}
@@ -14,6 +14,7 @@ header nav button{white-space:nowrap;overflow-wrap:normal;word-break:normal;min-
 @media screen and (max-width:319px){
  header nav button{flex-basis:calc((100% - 4px)/2)}
 }
+summary{font-size:18px;font-weight:650;cursor:pointer}details+p{margin-bottom:0}details p{border-top:1px solid #e3e3da;padding-top:10px}
 </style></head><body>
 <header><div><strong>MenúCasa</strong><nav></nav></div></header><main></main><dialog></dialog><div id=toast role=status></div><div id=print></div>
 <template><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="52" r="47" fill="#dddace"/><circle cx="50" cy="49" r="47" fill="#f3efe4"/><circle cx="50" cy="49" r="39" fill="#bc6438" stroke="white" stroke-width="5"/><ellipse cx="61.883435000011744" cy="50.01401759204686" rx="3.4035831980423925" ry="2.0228094984883485" transform="rotate(141.55446562057102 61.883435000011744 50.01401759204686)" fill="#bc6438"/><ellipse cx="49.66882233490533" cy="60.772837675702846" rx="3.8782596145189645" ry="2.9093412202360764" transform="rotate(77.87331046437532 49.66882233490533 60.772837675702846)" fill="#ffe9a8"/><ellipse cx="55.843547324508975" cy="69.62769959353471" rx="5.829504920090319" ry="4.489191957977225" transform="rotate(50.9542633923489 55.843547324508975 69.62769959353471)" fill="#467d42"/><ellipse cx="47.699474744345586" cy="40.43264510867661" rx="3.5542694072026153" ry="2.6059268543524325" transform="rotate(108.75846608018432 47.699474744345586 40.43264510867661)" fill="#ed6530"/><ellipse cx="70.68095175475149" cy="52.56686998197331" rx="3.4063182856917003" ry="2.9914276204032024" transform="rotate(55.4409669970353 70.68095175475149 52.56686998197331)" fill="#ffda7c"/><ellipse cx="41.69657999216458" cy="39.16049555852487" rx="5.082165285517538" ry="4.951953693270662" transform="rotate(149.14336800069705 41.69657999216458 39.16049555852487)" fill="#bc6438"/><ellipse cx="59.314296274358156" cy="36.706334511520495" rx="3.8966155438202508" ry="2.417444986951279" transform="rotate(119.87374140875123 59.314296274358156 36.706334511520495)" fill="#ffe9a8"/><ellipse cx="59.2061175919948" cy="41.04229575988839" rx="3.461554988502318" ry="4.3546917584513745" transform="rotate(138.2630575347054 59.2061175919948 41.04229575988839)" fill="#467d42"/><ellipse cx="70.59932121592072" cy="40.062487853170296" rx="4.03154885584095" ry="2.2416201188422833" transform="rotate(114.56024293534469 70.59932121592072 40.062487853170296)" fill="#ed6530"/><ellipse cx="49.55510018601921" cy="38.037058257116115" rx="3.6989132574288703" ry="3.6351176070212934" transform="rotate(85.29727241271048 49.55510018601921 38.037058257116115)" fill="#ffda7c"/><ellipse cx="33.77282845897256" cy="62.47738064976723" rx="5.119759224876649" ry="3.793292501845068" transform="rotate(112.02471060306985 33.77282845897256 62.47738064976723)" fill="#bc6438"/><ellipse cx="74.66423571511505" cy="49.32847214993302" rx="4.631252631839017" ry="4.4629833183544605" transform="rotate(81.63789500558651 74.66423571511505 49.32847214993302)" fill="#ffe9a8"/><ellipse cx="47.62102412060289" cy="40.40651261338019" rx="4.173021382267131" ry="3.970371763673784" transform="rotate(122.29392391736336 47.62102412060289 40.40651261338019)" fill="#467d42"/><ellipse cx="61.446104299097705" cy="35.24506684568504" rx="3.5327684313677103" ry="4.239025997109257" transform="rotate(138.59600491756387 61.446104299097705 35.24506684568504)" fill="#ed6530"/><ellipse cx="63.97268878354222" cy="51.49477939056195" rx="4.949889620742709" ry="4.794855822713513" transform="rotate(128.50874076062289 63.97268878354222 51.49477939056195)" fill="#ffda7c"/><ellipse cx="63.86003842956419" cy="68.25010513425408" rx="3.6060468273265505" ry="2.8290268773348197" transform="rotate(87.28364197876475 63.86003842956419 68.25010513425408)" fill="#bc6438"/><ellipse cx="51.886445419434665" cy="47.91830918979144" rx="4.1424744916811935" ry="3.5687816858146255" transform="rotate(150.82760918458348 51.886445419434665 47.91830918979144)" fill="#ffe9a8"/><ellipse cx="69.01135159230235" cy="65.524755061429" rx="4.229663888099447" ry="4.960967287403051" transform="rotate(58.6319629841633 69.01135159230235 65.524755061429)" fill="#467d42"/><ellipse cx="35.37158923781097" cy="39.87275208811188" rx="4.273097858425741" ry="2.9557065614292894" transform="rotate(33.61067652404805 35.37158923781097 39.87275208811188)" fill="#ed6530"/><ellipse cx="40.680965550597755" cy="76.72265407511114" rx="3.588766040554627" ry="3.3908436016136987" transform="rotate(174.50473928568175 40.680965550597755 76.72265407511114)" fill="#ffda7c"/><ellipse cx="61.35998140790731" cy="41.17016523361217" rx="5.6792907475863075" ry="2.839594683069547" transform="rotate(124.07030099261101 61.35998140790731 41.17016523361217)" fill="#bc6438"/><ellipse cx="47.0850959024639" cy="35.05118608764594" rx="5.379870315259263" ry="4.480388562418701" transform="rotate(173.43411426685478 47.0850959024639 35.05118608764594)" fill="#ffe9a8"/><ellipse cx="76.43866648164109" cy="37.1891384234498" rx="3.930037073758448" ry="3.133098658236255" transform="rotate(179.34893860451362 76.43866648164109 37.1891384234498)" fill="#467d42"/><ellipse cx="57.007576230910885" cy="76.49287380541816" rx="3.318109068702026" ry="2.459117674948237" transform="rotate(23.44577130090714 57.007576230910885 76.49287380541816)" fill="#ed6530"/><ellipse cx="59.328321195362335" cy="71.07335795613591" rx="3.2159712688140436" ry="4.829114957633016" transform="rotate(116.10557628614157 59.328321195362335 71.07335795613591)" fill="#ffda7c"/><ellipse cx="70.87947219049254" cy="54.75702720354303" rx="5.273577944037308" ry="3.024505435034868" transform="rotate(111.77079786163326 70.87947219049254 54.75702720354303)" fill="#bc6438"/><ellipse cx="44.33707991419303" cy="73.5031689991934" rx="4.824124289128987" ry="3.056927390888765" transform="rotate(46.719520048573386 44.33707991419303 73.5031689991934)" fill="#ffe9a8"/><ellipse cx="39.82472772603015" cy="78.12241340750214" rx="4.622376238285739" ry="2.2774368684168147" transform="rotate(52.886848884116326 39.82472772603015 78.12241340750214)" fill="#467d42"/><ellipse cx="65.11110018316504" cy="74.66749485792872" rx="4.042521979679597" ry="3.6669124749800717" transform="rotate(107.87801940360946 65.11110018316504 74.66749485792872)" fill="#ed6530"/><ellipse cx="57.01554569573402" cy="32.27743862166218" rx="4.672705009892911" ry="2.1531012701583565" transform="rotate(130.38285309001006 57.01554569573402 32.27743862166218)" fill="#ffda7c"/><ellipse cx="55.046924620031945" cy="55.84667361526847" rx="3.0742180352444843" ry="4.382518354050125" transform="rotate(119.15859122721412 55.046924620031945 55.84667361526847)" fill="#bc6438"/><ellipse cx="54.86526420365657" cy="53.648538792973056" rx="4.890269390721931" ry="4.757649863491603" transform="rotate(49.27534220240793 54.86526420365657 53.648538792973056)" fill="#ffe9a8"/><ellipse cx="68.71477435799301" cy="43.621585854955256" rx="4.030620219200207" ry="4.634024097879429" transform="rotate(122.58078357324972 68.71477435799301 43.621585854955256)" fill="#467d42"/><ellipse cx="40.7001147553503" cy="38.78143252510314" rx="4.225514312379767" ry="4.219048166749555" transform="rotate(152.55231358695417 40.7001147553503 38.78143252510314)" fill="#ed6530"/><ellipse cx="59.03340647014432" cy="62.18205171614754" rx="3.6365013563244144" ry="4.678295744433205" transform="rotate(126.9946013330457 59.03340647014432 62.18205171614754)" fill="#ffda7c"/><ellipse cx="50.90429819405465" cy="41.924029612981045" rx="3.7278745182454003" ry="4.387028150440672" transform="rotate(166.92746738294488 50.90429819405465 41.924029612981045)" fill="#bc6438"/><ellipse cx="28.80434590989681" cy="67.90050009065772" rx="4.244010266961535" ry="3.080556822512558" transform="rotate(115.1109581138524 28.80434590989681 67.90050009065772)" fill="#ffe9a8"/><ellipse cx="58.42625326069525" cy="64.42890833271028" rx="5.4423757388453815" ry="2.00904277433131" transform="rotate(118.91449117982502 58.42625326069525 64.42890833271028)" fill="#467d42"/><ellipse cx="45.81545418208688" cy="60.54212880098166" rx="4.228349165631621" ry="3.8644267706500495" transform="rotate(25.244058922512487 45.81545418208688 60.54212880098166)" fill="#ed6530"/><ellipse cx="72.75587127130996" cy="65.22193322483865" rx="3.5571863975176523" ry="3.6317830791844905" transform="rotate(142.69271122417072 72.75587127130996 65.22193322483865)" fill="#ffda7c"/><ellipse cx="22.9708333532658" cy="43.91002764129566" rx="5.0744759845894185" ry="4.717872994354867" transform="rotate(77.48496733488746 22.9708333532658 43.91002764129566)" fill="#bc6438"/><ellipse cx="76.63518697765764" cy="40.0519937895106" rx="4.039295962564319" ry="3.447242818515395" transform="rotate(168.603047294823 76.63518697765764 40.0519937895106)" fill="#ffe9a8"/></svg></template>
@@ -501,6 +502,946 @@ function fmt(n,k){return (n?n.toLocaleString('es-ES',{maximumFractionDigits:3})+
 function list(){let m=new Map;for(let s of [...S.plan.flatMap(id=>get(id)?.ingredientes||[]),'sal','pimienta']){let [n,k]=quantity(s);m.set(k,(m.get(k)||0)+n)}return [...m].map(([k,n])=>fmt(n,k)).concat(S.extras)}
 function download(all){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(all?S:S.recipes,null,2)],{type:'application/json'}));a.download=all?'Menucasa-copia.json':'recetas.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 function restore(i){S.plan=[...S.history[i].plan];S.locks=[];S.done=[];render(0)}
+const extraRecipes=[
+ {
+  "id": "mc22_0",
+  "nombre": "Garbanzos con calabaza y espinacas",
+  "grupo": "Legumbre",
+  "minutos": 30,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "400 g garbanzos cocidos escurridos",
+   "350 g calabaza",
+   "150 g espinacas",
+   "0.5 cebolla",
+   "250 ml caldo de verduras",
+   "1 cucharadita comino",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Sofríe la cebolla picada 5 min. Añade la calabaza en dados, el comino y el caldo. Cuece 15 min.",
+   "Incorpora los garbanzos y cuece 5 min más. Agrega las espinacas y remueve hasta que se ablanden."
+  ],
+  "adelanto": "Reparte el guiso con su caldo. Aplasta unos garbanzos para espesarlo antes de guardar."
+ },
+ {
+  "id": "mc22_1",
+  "nombre": "Dorada con limón e hinojo",
+  "grupo": "Pescado",
+  "minutos": 30,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "350 g filetes de dorada",
+   "1 bulbo de hinojo",
+   "1 limón",
+   "250 g patata",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Corta el hinojo y la patata en láminas finas. Aliña con aceite y hornea a 200 °C durante 15 min.",
+   "Coloca la dorada con limón encima. Hornea 10-12 min más hasta que el pescado esté hecho."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_2",
+  "nombre": "Espirales con pollo y pesto de nueces",
+  "grupo": "Pasta",
+  "minutos": 25,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "160 g espirales integrales",
+   "250 g pechuga de pollo",
+   "200 g tomate cherry",
+   "30 g nueces",
+   "25 g albahaca",
+   "25 g parmesano",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Cuece la pasta según el envase. Reserva medio vaso de agua. Tritura las nueces, la albahaca, el queso, el aceite y un poco de esa agua.",
+   "Saltea el pollo en tiras hasta cocinarlo por completo. Añade los tomates partidos 2 min y mezcla con la pasta y el pesto."
+  ],
+  "adelanto": "Guarda el pesto aparte y mézclalo al servir para que la pasta quede jugosa."
+ },
+ {
+  "id": "mc22_3",
+  "nombre": "Huevos al plato con pimientos",
+  "grupo": "Huevo",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "4 huevo",
+   "1 pimiento",
+   "300 g tomate triturado",
+   "0.5 cebolla",
+   "100 g pan integral",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Sofríe en el aceite la cebolla y el pimiento en tiras 8 min. Añade el tomate y cocina otros 8 min.",
+   "Abre huecos, casca los huevos y tapa hasta que cuajen. Acompaña con pan tostado."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_4",
+  "nombre": "Arroz con sepia y judías verdes",
+  "grupo": "Arroz",
+  "minutos": 35,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "160 g arroz",
+   "300 g sepia limpia",
+   "200 g judías verdes",
+   "100 g tomate triturado",
+   "450 ml caldo de pescado",
+   "1 diente de ajo",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Saltea en aceite la sepia troceada 4 min. Añade las judías cortadas, el ajo y el tomate. Cocina 6 min.",
+   "Agrega el arroz y el caldo caliente. Cuece unos 18 min, hasta que el arroz y la sepia estén tiernos."
+  ],
+  "adelanto": "Divide en recipientes poco profundos, enfría y refrigera en una hora. Consume en 24 horas."
+ },
+ {
+  "id": "mc22_5",
+  "nombre": "Crema de zanahoria y tostadas de ricota",
+  "grupo": "Verdura",
+  "minutos": 30,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "450 g zanahoria",
+   "1 puerro",
+   "500 ml caldo de verduras",
+   "150 g ricota",
+   "120 g pan integral",
+   "0.5 naranja",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Pocha el puerro en aceite. Agrega la zanahoria troceada y el caldo. Cuece 20 min y tritura con el zumo de naranja.",
+   "Tuesta el pan, unta con ricota y sirve junto a la crema."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_6",
+  "nombre": "Albóndigas de ternera con guisantes",
+  "grupo": "Carne",
+  "minutos": 40,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "300 g ternera picada",
+   "1 huevo",
+   "30 g pan rallado",
+   "200 g guisantes",
+   "300 g tomate triturado",
+   "0.5 cebolla",
+   "100 g pan integral",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Mezcla la carne con huevo y pan rallado. Forma bolas pequeñas y dóralas en el aceite. Reserva.",
+   "Pocha la cebolla 5 min. Incorpora el tomate, los guisantes y las albóndigas. Cocina tapado 20 min hasta que estén hechas por dentro. Sirve con pan."
+  ],
+  "adelanto": "Divide las albóndigas cubiertas con salsa. Lleva el pan por separado."
+ },
+ {
+  "id": "mc22_7",
+  "nombre": "Merluza crujiente y ensalada de col",
+  "grupo": "Pescado",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "350 g merluza",
+   "1 huevo",
+   "50 g pan rallado",
+   "250 g col",
+   "1 zanahoria",
+   "125 g yogur natural",
+   "0.5 limón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Seca el pescado descongelado y córtalo en tiras. Pasa por huevo batido y pan rallado. Pincela con aceite.",
+   "Cocina en freidora de aire a 190 °C unos 10-14 min, girando a mitad, hasta que esté hecho. Mezcla col y zanahoria ralladas con yogur y limón."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_8",
+  "nombre": "Lentejas con boniato y queso feta",
+  "grupo": "Legumbre",
+  "minutos": 35,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "400 g lentejas cocidas escurridas",
+   "300 g boniato",
+   "100 g queso feta",
+   "100 g rúcula",
+   "0.5 limón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Asa el boniato en dados con la mitad del aceite a 200 °C durante 25 min. Escurre las lentejas y deja templar el boniato.",
+   "Mezcla con la rúcula y el feta desmigado. Aliña con limón y el aceite restante."
+  ],
+  "adelanto": "Guarda rúcula y aliño aparte. Añádelos al abrir el táper."
+ },
+ {
+  "id": "mc22_9",
+  "nombre": "Pizza de calabacín y aceitunas",
+  "grupo": "Pizza",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "1 masa de pizza de 300 g",
+   "100 g tomate triturado",
+   "150 g mozzarella",
+   "1 calabacín",
+   "40 g aceitunas",
+   "orégano",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Precalienta a 220 °C. Lamina el calabacín y saltéalo 3 min con aceite.",
+   "Extiende el tomate sobre la masa y reparte queso, calabacín, aceitunas y orégano. Hornea 12-15 min hasta dorar."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_10",
+  "nombre": "Pollo al limón con cuscús y verduras",
+  "grupo": "Pollo",
+  "minutos": 30,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "300 g pechuga de pollo",
+   "140 g cuscús",
+   "1 calabacín",
+   "1 pimiento",
+   "1 limón",
+   "150 ml caldo de verduras",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Cubre el cuscús con caldo hirviendo según el envase. Tapa 5 min y separa los granos.",
+   "Dora el pollo en dados con aceite. Añade las verduras en cubos y saltea hasta que el pollo esté hecho. Mezcla con cuscús, zumo y ralladura de limón."
+  ],
+  "adelanto": "Deja hidratado el cuscús y reparte el pollo con sus jugos encima."
+ },
+ {
+  "id": "mc22_11",
+  "nombre": "Tortilla de champiñones y espárragos",
+  "grupo": "Huevo",
+  "minutos": 20,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "4 huevo",
+   "200 g champiñones",
+   "200 g espárragos verdes",
+   "2 tomate",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Saltea los espárragos troceados y los champiñones en aceite 8 min, hasta evaporar el agua.",
+   "Añade los huevos batidos y cuaja por ambos lados. Acompaña con tomate en rodajas."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_12",
+  "nombre": "Alubias con bacalao y puerro",
+  "grupo": "Legumbre",
+  "minutos": 30,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "400 g alubias cocidas escurridas",
+   "250 g bacalao desalado",
+   "1 puerro",
+   "1 zanahoria",
+   "300 ml caldo de pescado",
+   "1 cucharadita pimentón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Pocha puerro y zanahoria picados en aceite 8 min. Añade pimentón, caldo y alubias y cuece 10 min.",
+   "Añade el bacalao en dados sin espinas y cocina a fuego suave 5-7 min hasta que esté hecho. Prueba antes de salar."
+  ],
+  "adelanto": "Reparte el bacalao sobre las alubias y cubre con caldo para que no se seque."
+ },
+ {
+  "id": "mc22_13",
+  "nombre": "Berenjenas gratinadas con tomate",
+  "grupo": "Verdura",
+  "minutos": 40,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "2 berenjena",
+   "250 g tomate triturado",
+   "150 g mozzarella",
+   "30 g parmesano",
+   "albahaca",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Corta las berenjenas en rodajas, pincela con aceite y hornea a 200 °C durante 20 min.",
+   "Alterna capas de berenjena, tomate, albahaca y mozzarella. Termina con parmesano y hornea otros 15 min."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_14",
+  "nombre": "Macarrones con boloñesa de lentejas",
+  "grupo": "Pasta",
+  "minutos": 30,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "150 g macarrones integrales",
+   "250 g lentejas cocidas escurridas",
+   "300 g tomate triturado",
+   "1 zanahoria",
+   "0.5 cebolla",
+   "30 g parmesano",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Pocha en aceite la cebolla y la zanahoria rallada 7 min. Agrega tomate y lentejas y cocina 15 min.",
+   "Cuece la pasta al dente, escurre y mezcla con la salsa. Sirve con parmesano."
+  ],
+  "adelanto": "Reserva parte de la salsa para cubrir los macarrones y lleva el queso aparte."
+ },
+ {
+  "id": "mc22_15",
+  "nombre": "Salmón con brócoli y mostaza",
+  "grupo": "Pescado",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "320 g salmón",
+   "350 g brócoli",
+   "1 cucharadas mostaza",
+   "0.5 limón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Corta el brócoli en ramilletes, mezcla con aceite y cocina en freidora de aire a 185 °C 6 min.",
+   "Remueve y añade los lomos untados con mostaza y limón. Cocina 9-13 min más según el grosor, hasta que el salmón esté hecho."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_16",
+  "nombre": "Lomo con manzana y puré de patata",
+  "grupo": "Carne",
+  "minutos": 35,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "300 g lomo de cerdo",
+   "400 g patata",
+   "1 manzana",
+   "0.5 cebolla",
+   "100 ml leche",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Cuece las patatas peladas en dados 20 min. Escurre y aplasta con leche caliente.",
+   "Dora los filetes en aceite y reserva. Pocha cebolla y manzana en láminas 10 min con un poco de agua. Devuelve el lomo hasta completar la cocción."
+  ],
+  "adelanto": "Pon la manzana sobre el lomo y el puré en un lateral. Añade un chorrito de leche al recalentar si hace falta."
+ },
+ {
+  "id": "mc22_17",
+  "nombre": "Ensalada de garbanzos y pimiento asado",
+  "grupo": "Legumbre",
+  "minutos": 15,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "400 g garbanzos cocidos escurridos",
+   "200 g pimiento asado",
+   "1 pepino",
+   "80 g queso feta",
+   "0.5 limón",
+   "menta",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Aclara los garbanzos y corta el pimiento y el pepino en dados.",
+   "Mezcla con feta y menta picada. Bate el aceite con el zumo de limón y aliña."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_18",
+  "nombre": "Arroz integral con pollo al curry suave",
+  "grupo": "Arroz",
+  "minutos": 40,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "150 g arroz integral",
+   "300 g pechuga de pollo",
+   "1 calabacín",
+   "1 zanahoria",
+   "125 g yogur natural",
+   "1 cucharadita curry",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Cuece el arroz según el envase. Saltea el pollo en dados con aceite y las verduras picadas hasta que esté bien hecho.",
+   "Agrega el curry y remueve 1 min. Fuera del fuego añade el yogur y sirve junto al arroz."
+  ],
+  "adelanto": "Divide el arroz enseguida y refrigera en una hora. Guarda el yogur aparte y añádelo tras recalentar. Consume en 24 horas."
+ },
+ {
+  "id": "mc22_19",
+  "nombre": "Revuelto de gambas y espinacas",
+  "grupo": "Huevo",
+  "minutos": 20,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "4 huevo",
+   "180 g gambas peladas",
+   "200 g espinacas",
+   "1 diente de ajo",
+   "100 g pan integral",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Dora el ajo en aceite y saltea las gambas hasta que se vuelvan opacas. Añade espinacas y deja evaporar el líquido.",
+   "Incorpora los huevos batidos y remueve a fuego bajo hasta cuajarlos. Sirve con tostadas."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_20",
+  "nombre": "Quinoa con verduras asadas y atún",
+  "grupo": "Pescado",
+  "minutos": 35,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "140 g quinoa",
+   "2 lata atún",
+   "1 berenjena",
+   "1 pimiento",
+   "0.5 limón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Hornea las verduras en dados con aceite 25 min a 200 °C. Aclara la quinoa y cuécela según el envase.",
+   "Mezcla quinoa, verduras y atún escurrido. Aliña con limón."
+  ],
+  "adelanto": "Deja la quinoa y las verduras repartidas. Añade el atún y el limón por la mañana."
+ },
+ {
+  "id": "mc22_21",
+  "nombre": "Calabacines rellenos de carne mixta",
+  "grupo": "Carne",
+  "minutos": 45,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "2 calabacín",
+   "250 g carne picada mixta",
+   "150 g tomate triturado",
+   "0.5 cebolla",
+   "60 g mozzarella",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Parte los calabacines a lo largo, vacía con una cuchara y hornea las barcas 15 min a 200 °C.",
+   "Sofríe en aceite la pulpa y la cebolla picadas. Añade la carne y cocina por completo. Mezcla con tomate, rellena las barcas, cubre con queso y gratina 8 min."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_22",
+  "nombre": "Alubias con acelgas y huevo",
+  "grupo": "Legumbre",
+  "minutos": 25,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "400 g alubias cocidas escurridas",
+   "250 g acelgas",
+   "2 huevo",
+   "1 diente de ajo",
+   "250 ml caldo de verduras",
+   "1 cucharadita pimentón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Cuece los huevos 10 min. Dora el ajo en aceite y añade las acelgas troceadas. Saltea 5 min.",
+   "Agrega pimentón, caldo y alubias. Cuece 10 min y termina con el huevo picado."
+  ],
+  "adelanto": "Prepara el guiso y cuece los huevos. Refrigéralos por separado y pela los huevos por la mañana."
+ },
+ {
+  "id": "mc22_23",
+  "nombre": "Fajitas de pollo con aguacate",
+  "grupo": "Pollo",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "300 g pechuga de pollo",
+   "4 tortilla de trigo",
+   "1 pimiento",
+   "0.5 cebolla",
+   "1 aguacate",
+   "0.5 limón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Corta pollo y verduras en tiras. Saltéalos en aceite hasta que el pollo esté hecho.",
+   "Machaca el aguacate con limón. Calienta las tortillas en sartén seca y rellena con el salteado y el aguacate."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_24",
+  "nombre": "Patatas guisadas con merluza",
+  "grupo": "Pescado",
+  "minutos": 40,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "350 g merluza",
+   "450 g patata",
+   "1 puerro",
+   "100 g guisantes",
+   "500 ml caldo de pescado",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Sofríe el puerro en aceite 5 min. Añade patata chascada y caldo y cuece 20 min.",
+   "Agrega los guisantes y la merluza descongelada en trozos. Cuece suavemente 7-9 min hasta que esté hecha."
+  ],
+  "adelanto": "Guarda el pescado en trozos grandes cubierto de caldo y recalienta sin remover en exceso."
+ },
+ {
+  "id": "mc22_25",
+  "nombre": "Crema de coliflor con tostadas de jamón",
+  "grupo": "Verdura",
+  "minutos": 30,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "450 g coliflor",
+   "1 puerro",
+   "450 ml caldo de verduras",
+   "80 g jamón serrano",
+   "120 g pan integral",
+   "1 tomate",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Pocha el puerro en aceite. Añade la coliflor en ramilletes y el caldo. Cuece 20 min y tritura.",
+   "Tuesta el pan, frota con el tomate y coloca el jamón encima."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_26",
+  "nombre": "Canelones de espinacas y ricota",
+  "grupo": "Pasta",
+  "minutos": 45,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "10 placa de canelón",
+   "300 g espinacas",
+   "250 g ricota",
+   "300 g tomate triturado",
+   "50 g parmesano",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Prepara las placas según el envase. Saltea las espinacas en aceite hasta que se sequen y mezcla con ricota.",
+   "Rellena y enrolla las placas. Cubre con tomate y parmesano y hornea a 190 °C unos 20 min."
+  ],
+  "adelanto": "Monta y hornea los canelones. Coloca cinco en cada táper con salsa en la base."
+ },
+ {
+  "id": "mc22_27",
+  "nombre": "Brochetas de pollo con ensalada de pepino",
+  "grupo": "Pollo",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "300 g pechuga de pollo",
+   "1 pimiento",
+   "1 pepino",
+   "125 g yogur natural",
+   "0.5 limón",
+   "1 cucharadita pimentón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Ensarta dados pequeños de pollo y pimiento en brochetas aptas para freidora. Pincela con aceite y pimentón.",
+   "Cocina en freidora de aire a 190 °C unos 13-16 min, girando a mitad hasta que el pollo esté bien hecho. Sirve con pepino, yogur y limón."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_28",
+  "nombre": "Pisto con arroz y huevo duro",
+  "grupo": "Arroz",
+  "minutos": 35,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "140 g arroz",
+   "2 huevo",
+   "1 calabacín",
+   "1 pimiento",
+   "0.5 cebolla",
+   "300 g tomate triturado",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Sofríe las verduras en dados con aceite 10 min. Añade el tomate y cocina 15 min más.",
+   "Mientras tanto cuece el arroz según el envase y los huevos 10 min. Sirve con el pisto y los huevos partidos."
+  ],
+  "adelanto": "Enfría el arroz y refrigéralo en una hora. Guarda el huevo aparte para añadirlo tras recalentar. Consume en 24 horas."
+ },
+ {
+  "id": "mc22_29",
+  "nombre": "Dorada en papillote con cítricos",
+  "grupo": "Pescado",
+  "minutos": 30,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "350 g filetes de dorada",
+   "1 naranja",
+   "2 zanahoria",
+   "1 puerro",
+   "100 g pan integral",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Corta zanahorias y puerro en tiras finas y saltéalos 5 min en aceite. Reparte en dos hojas de papel de horno.",
+   "Coloca la dorada y rodajas de naranja encima. Cierra los paquetes y hornea a 200 °C 15-18 min hasta que esté hecha. Sirve con pan."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_30",
+  "nombre": "Garbanzos guisados con pollo y alcachofas",
+  "grupo": "Legumbre",
+  "minutos": 35,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "400 g garbanzos cocidos escurridos",
+   "220 g pechuga de pollo",
+   "250 g corazones de alcachofa",
+   "0.5 cebolla",
+   "300 ml caldo de verduras",
+   "1 cucharadita pimentón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Dora en aceite el pollo troceado y añade la cebolla picada. Cocina 6 min e incorpora pimentón y caldo.",
+   "Agrega los garbanzos y las alcachofas en cuartos. Cuece 18 min hasta que estén tiernas y el pollo completamente hecho."
+  ],
+  "adelanto": "Reparte el guiso con su caldo y reserva las alcachofas arriba para que conserven la forma."
+ },
+ {
+  "id": "mc22_31",
+  "nombre": "Tostas de sardinas, aguacate y tomate",
+  "grupo": "Pescado",
+  "minutos": 15,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "160 g pan integral",
+   "2 lata sardinas",
+   "1 aguacate",
+   "2 tomate",
+   "0.5 limón",
+   "100 g rúcula",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Tuesta el pan y machaca el aguacate con unas gotas de limón. Unta las tostadas.",
+   "Reparte el tomate en rodajas y las sardinas escurridas. Aliña la rúcula con el aceite y el limón restante."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_32",
+  "nombre": "Lasaña de ternera y berenjena",
+  "grupo": "Carne",
+  "minutos": 50,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "300 g ternera picada",
+   "2 berenjena",
+   "350 g tomate triturado",
+   "1 zanahoria",
+   "100 g mozzarella",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Corta las berenjenas en láminas, pincela con la mitad del aceite y hornea 15 min a 200 °C.",
+   "Sofríe con el resto la zanahoria rallada y la carne hasta cocinarla por completo. Añade tomate y reduce 10 min. Alterna capas de berenjena y carne, cubre con queso y gratina 10 min."
+  ],
+  "adelanto": "Espera unos minutos para cortar porciones limpias. Guarda cada porción con su salsa."
+ },
+ {
+  "id": "mc22_33",
+  "nombre": "Sopa de verduras con fideos y huevo",
+  "grupo": "Huevo",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "700 ml caldo de verduras",
+   "80 g fideos",
+   "2 huevo",
+   "1 puerro",
+   "1 zanahoria",
+   "100 g espinacas",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Rehoga el puerro y la zanahoria picados con aceite 5 min. Añade el caldo y cuece 10 min.",
+   "Agrega fideos y espinacas. Al final de la cocción indicada para los fideos, vierte los huevos batidos en hilo y remueve hasta que cuajen."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_34",
+  "nombre": "Cuscús con lentejas y verduras al comino",
+  "grupo": "Legumbre",
+  "minutos": 25,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "120 g cuscús",
+   "300 g lentejas cocidas escurridas",
+   "150 ml caldo de verduras",
+   "1 calabacín",
+   "1 zanahoria",
+   "1 cucharadita comino",
+   "0.5 limón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Hidrata el cuscús con el caldo caliente según el envase. Separa los granos con un tenedor.",
+   "Saltea las verduras en dados pequeños con aceite y comino 10 min. Añade lentejas y cuscús, mezcla y termina con limón."
+  ],
+  "adelanto": "Prepara la mezcla completa y lleva el limón aparte para exprimirlo al comer."
+ },
+ {
+  "id": "mc22_35",
+  "nombre": "Merluza en salsa verde con guisantes",
+  "grupo": "Pescado",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "350 g merluza",
+   "150 g guisantes",
+   "200 ml caldo de pescado",
+   "1 diente de ajo",
+   "10 g harina",
+   "perejil",
+   "100 g pan integral",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Dora el ajo en aceite, incorpora harina y remueve 1 min. Añade caldo poco a poco, perejil y guisantes. Cuece 6 min.",
+   "Coloca la merluza descongelada en la salsa y cocina 7-10 min según grosor hasta que esté hecha. Acompaña con pan."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_36",
+  "nombre": "Pasta fría con atún y judías verdes",
+  "grupo": "Pasta",
+  "minutos": 25,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "160 g espirales integrales",
+   "2 lata atún",
+   "200 g judías verdes",
+   "200 g tomate cherry",
+   "40 g aceitunas",
+   "1 cucharadas vinagre",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Cuece la pasta según el envase y las judías troceadas unos 8 min. Escurre y refresca.",
+   "Mezcla con el atún, tomates partidos y aceitunas. Aliña con aceite y vinagre."
+  ],
+  "adelanto": "Guarda la pasta y las judías con el atún. Añade por la mañana los tomates y lleva la vinagreta aparte."
+ },
+ {
+  "id": "mc22_37",
+  "nombre": "Lomo con boniato y ensalada de manzana",
+  "grupo": "Carne",
+  "minutos": 30,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "300 g lomo de cerdo",
+   "350 g boniato",
+   "1 manzana",
+   "100 g lechuga",
+   "0.5 limón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Corta el boniato en bastones, mezcla con la mitad del aceite y cocina en freidora de aire a 195 °C unos 18-22 min, removiendo a mitad.",
+   "Haz los filetes a la plancha hasta que estén cocinados. Acompaña con boniato, lechuga y manzana aliñadas con limón y el aceite restante."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_38",
+  "nombre": "Arroz al horno con verduras y alubias",
+  "grupo": "Arroz",
+  "minutos": 40,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "150 g arroz",
+   "250 g alubias cocidas escurridas",
+   "1 pimiento",
+   "1 calabacín",
+   "100 g tomate triturado",
+   "350 ml caldo de verduras",
+   "1 cucharadita pimentón",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Precalienta a 200 °C. Saltea en aceite las verduras picadas 7 min. Agrega tomate y pimentón y cocina 3 min.",
+   "Pasa a una fuente, añade arroz, alubias y caldo hirviendo. Hornea unos 20 min hasta que el arroz esté tierno y deja reposar 5 min."
+  ],
+  "adelanto": "Reparte en recipientes poco profundos, enfría y refrigera en una hora. Consume en 24 horas."
+ },
+ {
+  "id": "mc22_39",
+  "nombre": "Pizza de champiñones y rúcula con jamón serrano",
+  "grupo": "Pizza",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "1 masa de pizza de 300 g",
+   "100 g tomate triturado",
+   "125 g mozzarella",
+   "150 g champiñones",
+   "60 g jamón serrano",
+   "50 g rúcula",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Saltea los champiñones laminados en aceite. Extiende la masa y cubre con tomate, champiñones y mozzarella.",
+   "Hornea a 220 °C durante 12-15 min según el envase. Añade jamón y rúcula al sacar del horno."
+  ],
+  "adelanto": ""
+ },
+ {
+  "id": "mc22_40",
+  "nombre": "Pollo en salsa de almendras con patata",
+  "grupo": "Pollo",
+  "minutos": 40,
+  "tipo": "comida",
+  "taper": true,
+  "ingredientes": [
+   "350 g contramuslo de pollo deshuesado",
+   "350 g patata",
+   "40 g almendras tostadas",
+   "1 cebolla",
+   "250 ml caldo de pollo",
+   "1 diente de ajo",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Cuece las patatas en dados 18 min. Dora el pollo troceado en aceite y reserva. Pocha cebolla y ajo 8 min.",
+   "Tritura el sofrito con almendras y caldo. Vuelve a ponerlo al fuego con el pollo 15-20 min hasta que esté hecho. Incorpora las patatas escurridas."
+  ],
+  "adelanto": "Deja la salsa algo ligera y reparte por encima del pollo y la patata para que no se resequen."
+ },
+ {
+  "id": "mc22_41",
+  "nombre": "Tortilla de puerros con ensalada de naranja",
+  "grupo": "Huevo",
+  "minutos": 25,
+  "tipo": "cena",
+  "taper": false,
+  "ingredientes": [
+   "4 huevo",
+   "2 puerro",
+   "1 naranja",
+   "100 g rúcula",
+   "30 g nueces",
+   "1 cucharadas vinagre",
+   "2 cucharadas aceite"
+  ],
+  "pasos": [
+   "Pocha los puerros lavados y cortados en rodajas con la mitad del aceite 12 min. Mezcla con los huevos batidos y cuaja por ambos lados.",
+   "Pela la naranja, corta en gajos y mezcla con rúcula y nueces. Aliña con el resto del aceite y vinagre."
+  ],
+  "adelanto": ""
+ }
+];
+const plans=['Huerta y mar','Cocina de mercado','Sabores de casa'];
+function incorporate(data){
+ const add=extraRecipes.filter(r=>!data.recipes.some(x=>x.id===r.id));
+ if(!add.length)return data;
+ const next={...data,recipes:[...data.recipes,...add]};
+ return compatible(next)&&new Blob([JSON.stringify(next)]).size<=maxBytes?next:data
+}
+if(!blocked)S=incorporate(S);
+function presets(main){
+ main.append(h('Tres semanas para probar'));
+ plans.forEach((name,k)=>{
+  const ids=extraRecipes.slice(k*14,k*14+14).map(r=>r.id);
+  if(!ids.every(get)){main.append(p('Falta espacio en el recetario para cargar este plan.'));return}
+  const week=el('details','',el('summary','',name+' · Ver los 7 días'));
+  days.forEach((d,i)=>week.append(p(el('b','',d),el('br',''),'Comida · '+get(ids[2*i]).nombre,el('br',''),'Cena · '+get(ids[2*i+1]).nombre)));
+  const use=btn('Usar esta semana',()=>{
+   if(!confirm('¿Cargar «'+name+'»? El plan actual se guardará en Historial si es nuevo. Se reiniciarán las marcas de compra y los platos fijados.'))return;
+   const history=S.history.slice();
+   if(!history.some(a=>a.plan.every((id,i)=>S.plan[i]===id))){
+    history.unshift({name:'Plan anterior · '+new Date().toLocaleDateString('es-ES'),plan:[...S.plan]})
+   }
+   if(commit({...S,plan:ids,history,locks:[],done:[]})){render(0);say(name+' · Menú listo')}
+  },'primary');
+  main.append(el('article','',week,p(use)))
+ });
+ main.append(h('Tus semanas guardadas'))
+}
 function commit(next){
  if(!compatible(next)||new Blob([JSON.stringify(next)]).size>maxBytes){alert('Revisa el formato o el tamaño de la colección.');return false}
  const old=S;S=next;
@@ -527,7 +1468,7 @@ async function loadFile(f){
    if(!compatible(x))throw Error();
    if(!confirm('¿Sustituir todos los datos de esta versión por la copia de '+x.recipes.length+' recetas?'))return;
    const prev=blocked;blocked=false;
-   if(!commit(x)){blocked=prev;return}
+   if(!commit(incorporate(x))){blocked=prev;return}
    warning=''
   }
   render();say('Importación completada.')
@@ -645,7 +1586,7 @@ function render(t=tab){
   tools.append(btn('＋ Generar menú',generate,'primary'),btn('Guardar',archive),btn('Imprimir / PDF',pdf));
   const week=el('div','week',el('div','sp'),el('div','head','☀　Comida · táper'),el('div','head night','☾　Cena'));
   days.forEach((d,i)=>week.append(el('div','day',d),card(i*2),card(i*2+1)));
-  main.append(week,el('footer','','⇄ Cambiar plato　◇ Fijar al generar　·　Guarda la semana para repetirla después.'))
+  main.append(p(btn('Ver las 3 semanas en Historial',()=>render(4),'bare')),week,el('footer','','⇄ Cambiar plato　◇ Fijar al generar　·　Guarda la semana para repetirla después.'))
  }
  if(t===1){
   tools.append(btn('＋ Nueva receta',()=>edit(),'primary'),btn('Exportar JSON',()=>download(false)));
@@ -663,10 +1604,11 @@ function render(t=tab){
   main.append(el('p','note','Enfría y refrigera pronto los táperes. Para el arroz, hazlo en una hora y consúmelo en 24 horas.'),grid)
  }
  if(t===4){
+  presets(main);
   if(!S.history.length)main.append(p('Pulsa Guardar en Semana para conservar un menú.'));
   S.history.forEach((a,i)=>main.append(el('article','',h(a.name),p(a.plan.map(x=>get(x)?.nombre||'Fuera').join(' · ')),btn('Usar esta semana',()=>restore(i)))))
  }
- if(t===5)main.append(settings(),backups(),el('footer','','MenúCasa 2 · Almacenamiento local · Sin sincronización'))
+ if(t===5)main.append(settings(),backups(),el('footer','','MenúCasa 2.2 · Almacenamiento local · Sin sincronización'))
 }
 render();
 if(location.protocol==='https:'&&'serviceWorker' in navigator)

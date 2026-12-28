@@ -1,6 +1,6 @@
 'use strict';
 const base=self.registration.scope;
-const name='menu-'+base+'-v2.1';
+const name='menu-'+base+'-v2.2';
 const paths=['./','index.html','manifest.webmanifest','192.png','512.png'].map(p=>new URL(p,base).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(name);
@@ -9,6 +9,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  await caches.delete('menu-'+base+'-1');
  await caches.delete('menu-'+base+'-v2.0');
+ await caches.delete('menu-'+base+'-v2.1');
  await self.clients.claim();
 })()));
 self.addEventListener('fetch',event=>{
